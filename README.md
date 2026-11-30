@@ -14,11 +14,11 @@
 
 Markdown           0 hrs 41 mins   █████─────────────── 23.14 %
 Json               0 hrs 25 mins   ███───────────────── 14.12 %
-YAML               0 hrs 21 mins   ██────────────────── 12.03 %
+YAML               0 hrs 21 mins   ██────────────────── 12.02 %
 Svelte             0 hrs 14 mins   ██──────────────────  8.07 %
-Unknown            0 hrs 14 mins   ██──────────────────  7.89 %
+Unknown            0 hrs 14 mins   ██──────────────────  7.90 %
 INI                0 hrs 12 mins   █───────────────────  6.79 %
-Typescript         0 hrs 12 mins   █───────────────────  6.73 %
+Typescript         0 hrs 12 mins   █───────────────────  6.74 %
 Bash               0 hrs 11 mins   █───────────────────  6.34 %
 Text               0 hrs 10 mins   █───────────────────  5.87 %
 CSS                0 hrs 5 mins    █───────────────────  3.08 %
@@ -55,7 +55,7 @@ CSS                0 hrs 5 mins    █──────────────
   <details>
   <summary>Recent Pins</summary>
   <br />
-  <ul><li><a href=https://excalidash.xyz/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">ExcaliDash: Self-Hosted Excalidraw with Saving & Collaboration</a></li><li><a href=https://developers.google.com/style target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">About this guide  |  Google developer documentation style guide  |  Google for Developers</a></li><li><a href=https://github.com/vale-cli/Google target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">vale-cli/Google: A Vale-compatible implementation of the Google Developer Documentation Style Guide.</a></li><li><a href=https://rspress.rs/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">Rspress - Rsbuild-based Static Site Generator</a></li><li><a href=https://makefaster.dev/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">Makefaster — AI that makes your site faster. Automatically.</a></li></ul>
+  <ul><li><a href=https://personalagentprotocol.org/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">Personal Agent Protocol</a></li><li><a href=https://excalidash.xyz/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">ExcaliDash: Self-Hosted Excalidraw with Saving & Collaboration</a></li><li><a href=https://developers.google.com/style target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">About this guide  |  Google developer documentation style guide  |  Google for Developers</a></li><li><a href=https://github.com/vale-cli/Google target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">vale-cli/Google: A Vale-compatible implementation of the Google Developer Documentation Style Guide.</a></li><li><a href=https://rspress.rs/ target="_blank" rel="noopener noreferrer" style="color: #A52A2A;">Rspress - Rsbuild-based Static Site Generator</a></li></ul>
   </details>
 <hr>
   <div align="center">
