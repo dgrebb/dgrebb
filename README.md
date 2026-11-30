@@ -12,13 +12,13 @@
   <h3>🖥️ Last Seven Days</h3>
 <pre><code class="language-markdown">Total Time: 2 hrs 55 mins
 
-Markdown           0 hrs 41 mins   █████─────────────── 23.14 %
+Markdown           0 hrs 41 mins   █████─────────────── 23.15 %
 Json               0 hrs 25 mins   ███───────────────── 14.12 %
-YAML               0 hrs 21 mins   ██────────────────── 12.02 %
+YAML               0 hrs 21 mins   ██────────────────── 12.03 %
 Svelte             0 hrs 14 mins   ██──────────────────  8.07 %
-Unknown            0 hrs 14 mins   ██──────────────────  7.90 %
+Unknown            0 hrs 14 mins   ██──────────────────  7.89 %
 INI                0 hrs 12 mins   █───────────────────  6.79 %
-Typescript         0 hrs 12 mins   █───────────────────  6.74 %
+Typescript         0 hrs 12 mins   █───────────────────  6.73 %
 Bash               0 hrs 11 mins   █───────────────────  6.34 %
 Text               0 hrs 10 mins   █───────────────────  5.87 %
 CSS                0 hrs 5 mins    █───────────────────  3.08 %
