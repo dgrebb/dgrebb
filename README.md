@@ -12,9 +12,9 @@
   <h3>🖥️ Last Seven Days</h3>
 <pre><code class="language-markdown">Total Time: 12 hrs 51 mins
 
-Bash               2 hrs 35 mins   ████──────────────── 20.05 %
+Bash               2 hrs 35 mins   ████──────────────── 20.06 %
 Markdown           2 hrs 27 mins   ████──────────────── 19.11 %
-YAML               2 hrs 4 mins    ███───────────────── 16.03 %
+YAML               2 hrs 4 mins    ███───────────────── 16.04 %
 Typescript         1 hrs 39 mins   ███───────────────── 12.83 %
 Svelte             1 hrs 16 mins   ██──────────────────  9.91 %
 Json               1 hrs 8 mins    ██──────────────────  8.76 %
